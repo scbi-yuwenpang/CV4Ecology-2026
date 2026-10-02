@@ -38,6 +38,7 @@ __pycache__/
 *.so
 
 # Virtual environments / local environments
+.env
 .venv/
 venv/
 env/

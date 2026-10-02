@@ -51,3 +51,6 @@ dependencies:
   - pyyaml
   - tqdm
   - openpyxl
+
+  # NEON
+  - neonutilities
