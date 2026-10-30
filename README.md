@@ -123,7 +123,7 @@ The repository includes an `environment.yml` that should be kept focused on pack
 
 ```bash
 conda env create -f environment.yml
-conda activate neon-ecofunction-cv
+conda activate cv4eco-2026
 ```
 
 If the environment already exists:
